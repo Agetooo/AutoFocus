@@ -1,0 +1,10 @@
+/build/
+__pycache__/
+*.py[cod]
+*.afcfg
+*.debug.json
+/af-studio/camera-*.json
+/sprr463b/
+/spruj28f/
+/*.pdf
+/*.doc
